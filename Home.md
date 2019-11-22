@@ -1,6 +1,6 @@
 # Welcome to the white_rabbit wiki!
 ---
-# Goals
+# Goals:
 ## Create chat with:
 - Python 3.6
 - PostgreSQL
