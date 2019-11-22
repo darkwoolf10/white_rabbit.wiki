@@ -1,8 +1,8 @@
-Create chat with:
+## Create chat with:
 - Python 3.6
 - PostgreSQL
 - Redis
 - WebSocket
-Maybe:
+## Maybe:
 - Flask
 - React.js/Vue.js
