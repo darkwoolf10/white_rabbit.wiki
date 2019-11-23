@@ -7,6 +7,6 @@
 - Redis
 - WebSocket
 ## Maybe:
-- Flask
+- Django/Flask
 - React.js/Vue.js
 - Docker
